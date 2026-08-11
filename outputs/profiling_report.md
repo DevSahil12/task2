@@ -1,5 +1,5 @@
 # Data Profiling Report — customer_orders_raw.csv
-_Generated 2026-08-11 09:23_
+_Generated 2026-08-11 09:29_
 
 ## 1. Overview & Types (`df.info()` / `df.describe()`)
 - **Rows:** 8,240  |  **Columns:** 18
