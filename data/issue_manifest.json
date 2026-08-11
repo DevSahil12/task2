@@ -1,0 +1,80 @@
+{
+  "seed": 42,
+  "n_rows_generated": 8000,
+  "injected_issues": {
+    "missing_email": {
+      "column": "email",
+      "target_fraction": 0.09,
+      "n_rows": 720,
+      "note": "customers who signed up via guest checkout"
+    },
+    "missing_customer_age": {
+      "column": "customer_age",
+      "target_fraction": 0.16,
+      "n_rows": 1280,
+      "note": "age optional at signup, added later via profile update"
+    },
+    "missing_discount_pct": {
+      "column": "discount_pct",
+      "target_fraction": 0.18,
+      "n_rows": 1440,
+      "note": "discount only logged for promo-code orders"
+    },
+    "missing_delivery_status": {
+      "column": "delivery_status",
+      "target_fraction": 0.05,
+      "n_rows": 400,
+      "note": "status not yet synced from courier API"
+    },
+    "missing_product_category": {
+      "column": "product_category",
+      "target_fraction": 0.02,
+      "n_rows": 160,
+      "note": "legacy orders missing category tag"
+    },
+    "missing_customer_rating": {
+      "column": "customer_rating",
+      "target_fraction": 0.3,
+      "n_rows": 2400,
+      "note": "rating only submitted for delivered orders"
+    },
+    "exact_duplicate_rows": {
+      "n_rows": 160,
+      "note": "double-submitted form / retry on network failure"
+    },
+    "duplicate_primary_key_conflicting_data": {
+      "n_rows": 80,
+      "note": "same order_id reused with different total_amount -> PK not unique"
+    },
+    "impossible_customer_age": {
+      "n_rows": 48,
+      "note": "ages like 150, -5, 999 -> sensor/manual-entry errors"
+    },
+    "negative_quantity": {
+      "n_rows": 32,
+      "note": "return/refund rows incorrectly left negative in source system"
+    },
+    "non_numeric_quantity": {
+      "n_rows": 24,
+      "note": "manual order entry typed quantity as text"
+    },
+    "unit_price_spikes": {
+      "n_rows": 24,
+      "note": "decimal-point / currency-unit entry error (e.g. paise entered as rupees)"
+    },
+    "total_amount_spikes": {
+      "n_rows": 16,
+      "note": "total_amount not recalculated after manual price override"
+    },
+    "malformed_email": {
+      "n_rows": 160,
+      "note": "missing '@' symbol / trailing whitespace from CSV export bug"
+    },
+    "inconsistent_date_format": {
+      "n_rows": 480,
+      "note": "order_date mixes ISO (YYYY-MM-DD) and DD/MM/YYYY formats -> likely two source systems"
+    }
+  },
+  "final_row_count": 8240,
+  "final_column_count": 18
+}

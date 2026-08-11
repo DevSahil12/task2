@@ -1,0 +1,122 @@
+2026-08-11 03:45:18 | INFO    | run_all | ======================================================================
+2026-08-11 03:45:18 | INFO    | run_all | TASK 2 â€” PRE-PROJECT DATA PROFILING & AUDIT â€” PIPELINE START
+2026-08-11 03:45:18 | INFO    | run_all | ======================================================================
+2026-08-11 03:45:19 | INFO    | data_profiler | Loaded '/home/claude/task2_data_profiling/data/customer_orders_raw.csv': 8240 rows x 18 cols
+2026-08-11 03:45:19 | INFO    | data_profiler | START  step='basic_info'
+2026-08-11 03:45:19 | INFO    | data_profiler | OK     step='basic_info'
+2026-08-11 03:45:19 | INFO    | data_profiler | START  step='missingness_analysis'
+2026-08-11 03:45:19 | INFO    | data_profiler | OK     step='missingness_analysis'
+2026-08-11 03:45:19 | INFO    | data_profiler | START  step='distribution_analysis'
+2026-08-11 03:45:21 | INFO    | data_profiler | OK     step='distribution_analysis'
+2026-08-11 03:45:21 | INFO    | data_profiler | START  step='duplicate_analysis'
+2026-08-11 03:45:21 | INFO    | data_profiler | OK     step='duplicate_analysis'
+2026-08-11 03:45:21 | INFO    | data_profiler | START  step='categorical_consistency'
+2026-08-11 03:45:21 | INFO    | data_profiler | OK     step='categorical_consistency'
+2026-08-11 03:45:21 | INFO    | quality_audit | Built 17 prioritised data-quality issues.
+2026-08-11 03:45:21 | INFO    | run_all | Wrote 17 prioritised issues -> /home/claude/task2_data_profiling/outputs/data_quality_issues.csv
+2026-08-11 03:45:21 | INFO    | run_all | Wrote profiling report -> /home/claude/task2_data_profiling/outputs/profiling_report.md
+2026-08-11 03:45:21 | INFO    | run_all | Wrote audit note -> /home/claude/task2_data_profiling/outputs/audit_note.md
+2026-08-11 03:45:21 | INFO    | run_all | Wrote live dashboard -> /home/claude/task2_data_profiling/outputs/dashboard.html
+2026-08-11 03:45:21 | INFO    | run_all | ----------------------------------------------------------------------
+2026-08-11 03:45:21 | INFO    | run_all | RUN SUMMARY
+2026-08-11 03:45:21 | INFO    | run_all |   Rows profiled:            8240
+2026-08-11 03:45:21 | INFO    | run_all |   Columns:                  18
+2026-08-11 03:45:21 | INFO    | run_all |   Missing cells:            6592
+2026-08-11 03:45:21 | INFO    | run_all |   Exact duplicate rows:     121
+2026-08-11 03:45:21 | INFO    | run_all |   Primary key unique?:      False
+2026-08-11 03:45:21 | INFO    | run_all |   Data-quality issues:      17 (5 HIGH, 7 MEDIUM, 5 LOW)
+2026-08-11 03:45:21 | INFO    | run_all |   Pipeline step failures:   0
+2026-08-11 03:45:21 | INFO    | run_all | ======================================================================
+2026-08-11 03:45:21 | INFO    | run_all | PIPELINE COMPLETE â€” open outputs/dashboard.html to view live results
+2026-08-11 03:45:21 | INFO    | run_all | ======================================================================
+2026-08-11 03:45:24 | INFO    | data_profiler | Loaded '/tmp/tmpfhdxszhd.csv': 4 rows x 3 cols
+2026-08-11 03:45:24 | INFO    | data_profiler | START  step='basic_info'
+2026-08-11 03:45:24 | INFO    | data_profiler | OK     step='basic_info'
+2026-08-11 03:45:24 | INFO    | data_profiler | START  step='missingness_analysis'
+2026-08-11 03:45:24 | INFO    | data_profiler | OK     step='missingness_analysis'
+2026-08-11 03:45:24 | INFO    | data_profiler | START  step='distribution_analysis'
+2026-08-11 03:45:24 | INFO    | data_profiler | OK     step='distribution_analysis'
+2026-08-11 03:45:24 | INFO    | data_profiler | START  step='duplicate_analysis'
+2026-08-11 03:45:25 | INFO    | data_profiler | OK     step='duplicate_analysis'
+2026-08-11 03:45:25 | INFO    | data_profiler | START  step='categorical_consistency'
+2026-08-11 03:45:25 | INFO    | data_profiler | OK     step='categorical_consistency'
+2026-08-11 03:45:25 | INFO    | data_profiler | Loaded '/tmp/tmpdsjjnktk.csv': 5 rows x 2 cols
+2026-08-11 03:45:25 | INFO    | data_profiler | START  step='basic_info'
+2026-08-11 03:45:25 | INFO    | data_profiler | OK     step='basic_info'
+2026-08-11 03:45:25 | INFO    | data_profiler | START  step='missingness_analysis'
+2026-08-11 03:45:25 | INFO    | data_profiler | OK     step='missingness_analysis'
+2026-08-11 03:45:25 | INFO    | data_profiler | START  step='distribution_analysis'
+2026-08-11 03:45:25 | INFO    | data_profiler | OK     step='distribution_analysis'
+2026-08-11 03:45:25 | INFO    | data_profiler | START  step='duplicate_analysis'
+2026-08-11 03:45:25 | INFO    | data_profiler | OK     step='duplicate_analysis'
+2026-08-11 03:45:25 | INFO    | data_profiler | START  step='categorical_consistency'
+2026-08-11 03:45:25 | INFO    | data_profiler | OK     step='categorical_consistency'
+2026-08-11 03:45:25 | INFO    | data_profiler | Loaded '/tmp/tmpsmeyd126.csv': 3 rows x 2 cols
+2026-08-11 03:45:25 | INFO    | data_profiler | START  step='basic_info'
+2026-08-11 03:45:25 | INFO    | data_profiler | OK     step='basic_info'
+2026-08-11 03:45:25 | INFO    | data_profiler | START  step='missingness_analysis'
+2026-08-11 03:45:26 | INFO    | data_profiler | OK     step='missingness_analysis'
+2026-08-11 03:45:26 | INFO    | data_profiler | START  step='distribution_analysis'
+2026-08-11 03:45:26 | INFO    | data_profiler | OK     step='distribution_analysis'
+2026-08-11 03:45:26 | INFO    | data_profiler | START  step='duplicate_analysis'
+2026-08-11 03:45:26 | INFO    | data_profiler | OK     step='duplicate_analysis'
+2026-08-11 03:45:26 | INFO    | data_profiler | START  step='categorical_consistency'
+2026-08-11 03:45:26 | INFO    | data_profiler | OK     step='categorical_consistency'
+2026-08-11 03:45:26 | INFO    | quality_audit | Built 0 prioritised data-quality issues.
+2026-08-11 03:45:26 | INFO    | data_profiler | Loaded '/home/claude/task2_data_profiling/data/customer_orders_raw.csv': 8240 rows x 18 cols
+2026-08-11 03:45:26 | INFO    | data_profiler | START  step='basic_info'
+2026-08-11 03:45:26 | INFO    | data_profiler | OK     step='basic_info'
+2026-08-11 03:45:26 | INFO    | data_profiler | START  step='missingness_analysis'
+2026-08-11 03:45:26 | INFO    | data_profiler | OK     step='missingness_analysis'
+2026-08-11 03:45:26 | INFO    | data_profiler | START  step='distribution_analysis'
+2026-08-11 03:45:28 | INFO    | data_profiler | OK     step='distribution_analysis'
+2026-08-11 03:45:28 | INFO    | data_profiler | START  step='duplicate_analysis'
+2026-08-11 03:45:28 | INFO    | data_profiler | OK     step='duplicate_analysis'
+2026-08-11 03:45:28 | INFO    | data_profiler | START  step='categorical_consistency'
+2026-08-11 03:45:28 | INFO    | data_profiler | OK     step='categorical_consistency'
+2026-08-11 03:45:28 | INFO    | quality_audit | Built 17 prioritised data-quality issues.
+2026-08-11 03:45:28 | INFO    | data_profiler | Loaded '/tmp/tmph5gm5ncp.csv': 1 rows x 2 cols
+2026-08-11 03:45:28 | INFO    | data_profiler | START  step='basic_info'
+2026-08-11 03:45:28 | INFO    | data_profiler | OK     step='basic_info'
+2026-08-11 03:45:28 | INFO    | data_profiler | START  step='missingness_analysis'
+2026-08-11 03:45:28 | INFO    | data_profiler | OK     step='missingness_analysis'
+2026-08-11 03:45:28 | INFO    | data_profiler | START  step='distribution_analysis'
+2026-08-11 03:45:28 | INFO    | data_profiler | OK     step='distribution_analysis'
+2026-08-11 03:45:28 | INFO    | data_profiler | START  step='duplicate_analysis'
+2026-08-11 03:45:28 | INFO    | data_profiler | OK     step='duplicate_analysis'
+2026-08-11 03:45:28 | INFO    | data_profiler | START  step='categorical_consistency'
+2026-08-11 03:45:28 | INFO    | data_profiler | OK     step='categorical_consistency'
+2026-08-11 09:18:52 | INFO    | run_all | ======================================================================
+2026-08-11 09:18:52 | INFO    | run_all | TASK 2 — PRE-PROJECT DATA PROFILING & AUDIT — PIPELINE START
+2026-08-11 09:18:52 | INFO    | run_all | ======================================================================
+2026-08-11 09:18:52 | INFO    | data_profiler | Loaded 'C:\Users\Sahil\Downloads\Task2_Data_Profiling_Audit\task2_data_profiling\data\customer_orders_raw.csv': 8240 rows x 18 cols
+2026-08-11 09:18:52 | INFO    | data_profiler | START  step='basic_info'
+2026-08-11 09:18:53 | INFO    | data_profiler | OK     step='basic_info'
+2026-08-11 09:18:53 | INFO    | data_profiler | START  step='missingness_analysis'
+2026-08-11 09:18:53 | INFO    | data_profiler | OK     step='missingness_analysis'
+2026-08-11 09:18:53 | INFO    | data_profiler | START  step='distribution_analysis'
+2026-08-11 09:18:55 | INFO    | data_profiler | OK     step='distribution_analysis'
+2026-08-11 09:18:55 | INFO    | data_profiler | START  step='duplicate_analysis'
+2026-08-11 09:18:55 | INFO    | data_profiler | OK     step='duplicate_analysis'
+2026-08-11 09:18:55 | INFO    | data_profiler | START  step='categorical_consistency'
+2026-08-11 09:18:55 | INFO    | data_profiler | OK     step='categorical_consistency'
+2026-08-11 09:18:55 | INFO    | quality_audit | Built 17 prioritised data-quality issues.
+2026-08-11 09:18:55 | INFO    | run_all | Wrote 17 prioritised issues -> C:\Users\Sahil\Downloads\Task2_Data_Profiling_Audit\task2_data_profiling\outputs\data_quality_issues.csv
+2026-08-11 09:23:19 | INFO    | run_all | ======================================================================
+2026-08-11 09:23:19 | INFO    | run_all | TASK 2 — PRE-PROJECT DATA PROFILING & AUDIT — PIPELINE START
+2026-08-11 09:23:19 | INFO    | run_all | ======================================================================
+2026-08-11 09:23:19 | INFO    | data_profiler | Loaded 'C:\Users\Sahil\Downloads\Task2_Data_Profiling_Audit\task2_data_profiling\data\customer_orders_raw.csv': 8240 rows x 18 cols
+2026-08-11 09:23:19 | INFO    | data_profiler | START  step='basic_info'
+2026-08-11 09:23:19 | INFO    | data_profiler | OK     step='basic_info'
+2026-08-11 09:23:19 | INFO    | data_profiler | START  step='missingness_analysis'
+2026-08-11 09:23:19 | INFO    | data_profiler | OK     step='missingness_analysis'
+2026-08-11 09:23:19 | INFO    | data_profiler | START  step='distribution_analysis'
+2026-08-11 09:23:21 | INFO    | data_profiler | OK     step='distribution_analysis'
+2026-08-11 09:23:21 | INFO    | data_profiler | START  step='duplicate_analysis'
+2026-08-11 09:23:21 | INFO    | data_profiler | OK     step='duplicate_analysis'
+2026-08-11 09:23:21 | INFO    | data_profiler | START  step='categorical_consistency'
+2026-08-11 09:23:21 | INFO    | data_profiler | OK     step='categorical_consistency'
+2026-08-11 09:23:21 | INFO    | quality_audit | Built 17 prioritised data-quality issues.
+2026-08-11 09:23:21 | INFO    | run_all | Wrote 17 prioritised issues -> C:\Users\Sahil\Downloads\Task2_Data_Profiling_Audit\task2_data_profiling\outputs\data_quality_issues.csv
+2026-08-11 09:23:21 | INFO    | run_all | Wrote profiling report -> C:\Users\Sahil\Downloads\Task2_Data_Profiling_Audit\task2_data_profiling\outputs\profiling_report.md
+2026-08-11 09:23:21 | INFO    | run_all | Wrote audit note -> C:\Users\Sahil\Downloads\Task2_Data_Profiling_Audit\task2_data_profiling\outputs\audit_note.md
